@@ -12,7 +12,7 @@
 <!-- PART 2: LIVE BLUEPRINT WIDGETS             -->
 <!-- ========================================== -->
 
-### 📊 GitHub Analytics
+###  GitHub Analytics
 
 <div align="center">
   
@@ -32,7 +32,7 @@
 <!-- PART 3: CONNECT WITH ME                    -->
 <!-- ========================================== -->
 
-### 📬 Connect With Me
+###  Connect With Me
 
 <div align="center">
 
@@ -56,7 +56,7 @@
 <!-- PART 4: SUPPORT ME / FOOTER                -->
 <!-- ========================================== -->
 
-### ☕ Support Me
+###  Support Me
 
 <div align="center">
   
@@ -68,6 +68,6 @@
   <br />
   <br />
 
-  <p style="color: #FFFFFF;">Thanks for visiting! 👋</p>
+  <p style="color: #FFFFFF;">Thanks for visiting! </p>
 
 </div>
