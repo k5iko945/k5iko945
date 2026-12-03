@@ -1,6 +1,6 @@
 const fs = require('fs');
 
-const username = 'k5iko945'; // Your GitHub username
+const username = 'k5iko945'; 
 const token = process.env.GITHUB_TOKEN;
 
 async function updateRepos() {
@@ -16,17 +16,19 @@ async function updateRepos() {
     if (!response.ok) throw new Error(`GitHub API error: ${response.status}`);
     const repos = await response.json();
     
-    // Format as styled HTML blocks instead of plain text
-    let repoMarkdown = '';
+    // Using HTML Tables instead of DIVs to bypass GitHub's sanitizer
+    let repoMarkdown = '<table width="100%" style="border-collapse: separate; border-spacing: 0 12px;">\n';
+
     repos.forEach(repo => {
-      repoMarkdown += `
-<div style="background-color: #0A2B5E; padding: 15px; margin-bottom: 10px; border-radius: 8px; border-left: 5px solid #FFFFFF; text-align: left;">
-  <a href="${repo.html_url}" style="color: #FFFFFF; font-size: 18px; font-weight: bold; text-decoration: none;">📁 ${repo.name}</a>
-  <p style="color: #E2E8F0; margin: 5px 0 10px 0; font-size: 14px;">${repo.description || 'No description provided.'}</p>
-  <span style="color: #FFFFFF; font-size: 12px; background: rgba(255,255,255,0.2); padding: 3px 8px; border-radius: 4px; font-weight: bold;">${repo.language || 'Code'}</span>
-</div>
-`;
+      repoMarkdown += `<tr>
+  <td style="background-color: #0A2B5E; padding: 15px; border-radius: 8px; border-left: 4px solid #FFFFFF;">
+    <h3 style="margin: 0; padding: 0; font-size: 18px;"><a href="${repo.html_url}" style="color: #FFFFFF; text-decoration: none;">📁 ${repo.name}</a></h3>
+    <p style="color: #E2E8F0; margin: 8px 0; font-size: 14px;">${repo.description || 'No description provided.'}</p>
+    <span style="background-color: #1E3A8A; color: #FFFFFF; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: bold;">${repo.language || 'Code'}</span>
+  </td>
+</tr>\n`;
     });
+    repoMarkdown += '</table>';
 
     const readmePath = 'README.md';
     let readme = fs.readFileSync(readmePath, 'utf8');
@@ -38,7 +40,7 @@ async function updateRepos() {
     readme = readme.replace(regex, `${startTag}\n${repoMarkdown}\n${endTag}`);
 
     fs.writeFileSync(readmePath, readme);
-    console.log('README updated successfully with styled HTML repos!');
+    console.log('README updated successfully with Table layout!');
   } catch (error) {
     console.error('Error:', error);
     process.exit(1);
