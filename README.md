@@ -13,6 +13,9 @@
 <!-- PART 2: SIDE-BY-SIDE DASHBOARD             -->
 <!-- ========================================== -->
 
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=k5iko945&label=Profile%20Views&color=0A2B5E&style=flat-square" alt="Profile Views" />
+</p>
 
 <div align="center">
   <!-- Stats Card (Left) -->
