@@ -34,6 +34,10 @@
 
 
 <!-- REPOS:START -->
+- **[k5iko945](https://github.com/k5iko945/k5iko945)** - No description provided `JavaScript`
+- **[github-readme-stats](https://github.com/k5iko945/github-readme-stats)** - :zap: Dynamically generated stats for your github readmes `Code`
+- **[eco-check](https://github.com/k5iko945/eco-check)** - A simple tool to check if products are truly green or just greenwashed. `HTML`
+
 <!-- REPOS:END -->
 
 <div align="center">
