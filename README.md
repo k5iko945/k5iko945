@@ -15,13 +15,13 @@
 ###  GitHub Analytics
 
 <div align="center">
-  <img src="assets/metrics-base.svg" width="100%" alt="GitHub profile statistics" />
+  <img src="assets/metrics-base.svg" width="800" alt="GitHub profile statistics" />
   <br />
   <br />
-  <img src="assets/metrics-isocalendar.svg" width="100%" alt="Isometric commit calendar" />
+  <img src="assets/metrics-isocalendar.svg" width="800" alt="Isometric commit calendar" />
   <br />
   <br />
-  <img src="assets/metrics-languages.svg" width="100%" alt="Most-used programming languages" />
+  <img src="assets/metrics-languages.svg" width="800" alt="Most-used programming languages" />
 </div>
 
 <br />
