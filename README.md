@@ -34,9 +34,24 @@
 
 
 <!-- REPOS:START -->
-- **[k5iko945](https://github.com/k5iko945/k5iko945)** - No description provided `JavaScript`
-- **[github-readme-stats](https://github.com/k5iko945/github-readme-stats)** - :zap: Dynamically generated stats for your github readmes `Code`
-- **[eco-check](https://github.com/k5iko945/eco-check)** - A simple tool to check if products are truly green or just greenwashed. `HTML`
+
+<div style="background-color: #0A2B5E; padding: 15px; margin-bottom: 10px; border-radius: 8px; border-left: 5px solid #FFFFFF; text-align: left;">
+  <a href="https://github.com/k5iko945/k5iko945" style="color: #FFFFFF; font-size: 18px; font-weight: bold; text-decoration: none;">📁 k5iko945</a>
+  <p style="color: #E2E8F0; margin: 5px 0 10px 0; font-size: 14px;">No description provided.</p>
+  <span style="color: #FFFFFF; font-size: 12px; background: rgba(255,255,255,0.2); padding: 3px 8px; border-radius: 4px; font-weight: bold;">JavaScript</span>
+</div>
+
+<div style="background-color: #0A2B5E; padding: 15px; margin-bottom: 10px; border-radius: 8px; border-left: 5px solid #FFFFFF; text-align: left;">
+  <a href="https://github.com/k5iko945/github-readme-stats" style="color: #FFFFFF; font-size: 18px; font-weight: bold; text-decoration: none;">📁 github-readme-stats</a>
+  <p style="color: #E2E8F0; margin: 5px 0 10px 0; font-size: 14px;">:zap: Dynamically generated stats for your github readmes</p>
+  <span style="color: #FFFFFF; font-size: 12px; background: rgba(255,255,255,0.2); padding: 3px 8px; border-radius: 4px; font-weight: bold;">Code</span>
+</div>
+
+<div style="background-color: #0A2B5E; padding: 15px; margin-bottom: 10px; border-radius: 8px; border-left: 5px solid #FFFFFF; text-align: left;">
+  <a href="https://github.com/k5iko945/eco-check" style="color: #FFFFFF; font-size: 18px; font-weight: bold; text-decoration: none;">📁 eco-check</a>
+  <p style="color: #E2E8F0; margin: 5px 0 10px 0; font-size: 14px;">A simple tool to check if products are truly green or just greenwashed.</p>
+  <span style="color: #FFFFFF; font-size: 12px; background: rgba(255,255,255,0.2); padding: 3px 8px; border-radius: 4px; font-weight: bold;">HTML</span>
+</div>
 
 <!-- REPOS:END -->
 
