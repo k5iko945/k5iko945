@@ -101,5 +101,5 @@
   <br />
 
 <div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&bg_color=0A2B5E&text_color=FFFFFF&border=true&border_color=FFFFFF" alt="Dev Quote" /></div>
+  <img src="https://github-readme-quotes.vercel.app/api?type=horizontal&theme=dark" alt="Dev Quote" />
 </div>
