@@ -1,16 +1,75 @@
-## Hi there 👋
+<!-- ========================================== -->
+<!-- PART 1: THE FIGMA IMAGE (YOUR NOTEBOOK)  -->
+<!-- ========================================== -->
+<div align="center">
+  <img src="Slide 16_9 - 1 (1).png" width="100%" alt="Blueprint Notebook Design" />
+</div>
 
-<!--
-**k5iko945/k5iko945** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br />
+<br />
 
-Here are some ideas to get you started:
+<!-- ========================================== -->
+<!-- PART 2: LIVE BLUEPRINT WIDGETS             -->
+<!-- ========================================== -->
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 GitHub Analytics
+
+<div align="center">
+  
+  <!-- GitHub Stats Card -->
+  <img src="https://github-readme-stats.vercel.app/api?username=k5iko945&show_icons=true&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" alt="GitHub Stats" />
+  
+  <br />
+  <br />
+
+  <!-- Activity Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=k5iko945&bg_color=0A2B5E&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+
+</div>
+
+<br />
+<br />
+
+<!-- ========================================== -->
+<!-- PART 3: CONNECT WITH ME                    -->
+<!-- ========================================== -->
+
+### 📬 Connect With Me
+
+<div align="center">
+
+  <!-- Replace the URLs inside the parentheses with your actual profile links -->
+  <a href="https://www.linkedin.com/in/alexaregodos/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A2B5E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.facebook.com/Lregodos">
+    <img src="https://img.shields.io/badge/Facebook-0A2B5E?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="mailto:regodos.alexa@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0A2B5E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+
+</div>
+
+<br />
+<br />
+
+<!-- ========================================== -->
+<!-- PART 4: SUPPORT ME / FOOTER                -->
+<!-- ========================================== -->
+
+### ☕ Support Me
+
+<div align="center">
+  
+  <!-- Replace with your Buy Me a Coffee link -->
+  <a href="https://ko-fi.com/lielregodos#payment-widget">
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-0A2B5E?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me A Coffee" />
+  </a>
+
+  <br />
+  <br />
+
+  <p style="color: #FFFFFF;">Thanks for visiting! 👋</p>
+
+</div>
