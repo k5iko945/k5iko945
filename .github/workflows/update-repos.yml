@@ -1,45 +1,33 @@
-const fs = require('fs');
+name: Update Recent Repositories
 
-const username = 'k5iko945'; // Your GitHub username
-const token = process.env.GITHUB_TOKEN;
+on:
+  schedule:
+    - cron: '0 0 * * *' # Runs every day at midnight UTC
+  workflow_dispatch: # Allows you to run it manually
 
-async function updateRepos() {
-  try {
-    // 1. Fetch your latest 3 repos, sorted by recently pushed
-    const response = await fetch(`https://api.github.com/users/${username}/repos?sort=pushed&per_page=3`, {
-      headers: {
-        'Authorization': `Bearer ${token}`,
-        'Accept': 'application/vnd.github.v3+json',
-        'User-Agent': username
-      }
-    });
-    
-    if (!response.ok) throw new Error(`GitHub API error: ${response.status}`);
-    const repos = await response.json();
-    
-    // 2. Format the data into Markdown
-    let repoMarkdown = '';
-    repos.forEach(repo => {
-      repoMarkdown += `- **[${repo.name}](${repo.html_url})** - ${repo.description || 'No description provided'} \`${repo.language || 'Code'}\`\n`;
-    });
+permissions:
+  contents: write
 
-    // 3. Update README.md
-    const readmePath = 'README.md';
-    let readme = fs.readFileSync(readmePath, 'utf8');
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
 
-    const startTag = '<!-- REPOS:START -->';
-    const endTag = '<!-- REPOS:END -->';
-    
-    // Regex to find everything between the tags
-    const regex = new RegExp(`(${startTag})[\\s\\S]*?(${endTag})`);
-    readme = readme.replace(regex, `${startTag}\n${repoMarkdown}\n${endTag}`);
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
 
-    fs.writeFileSync(readmePath, readme);
-    console.log('README updated successfully with recent repos!');
-  } catch (error) {
-    console.error('Error:', error);
-    process.exit(1);
-  }
-}
+      - name: Run Update Script
+        run: node scripts/update-repos.js
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-updateRepos();
+      - name: Commit and Push Changes
+        run: |
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "docs: auto-update recent repositories" && git push)
