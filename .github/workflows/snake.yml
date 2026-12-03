@@ -2,7 +2,7 @@ name: Generate Snake
 
 on:
   schedule:
-    - cron: "0 */24 * * *" # Runs every 24 hours
+    - cron: "0 */24 * * *"
   workflow_dispatch:
 
 permissions:
@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: $k5iko945
+          github_user_name: k5iko945 
           outputs: |
             dist/snake.svg?color_snake=#FFFFFF&color_dots=#0A2B5E,#1E3A8A,#3B82F6,#60A5FA,#93C5FD
       - uses: crazy-max/ghaction-github-pages@v3.1.0
