@@ -44,21 +44,21 @@
 <!-- REPOS:START -->
 <table width="100%" style="border-collapse: separate; border-spacing: 0 12px;">
 <tr>
-  <td style="background-color: #0A2B5E; padding: 15px; border-radius: 8px; border-left: 4px solid #FFFFFF;">
+  <td bgcolor="#0A2B5E" style="padding: 15px; border-radius: 8px; border-left: 4px solid #FFFFFF;">
     <h3 style="margin: 0; padding: 0; font-size: 18px;"><a href="https://github.com/k5iko945/k5iko945" style="color: #FFFFFF; text-decoration: none;">📁 k5iko945</a></h3>
     <p style="color: #E2E8F0; margin: 8px 0; font-size: 14px;">No description provided.</p>
     <span style="background-color: #1E3A8A; color: #FFFFFF; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: bold;">JavaScript</span>
   </td>
 </tr>
 <tr>
-  <td style="background-color: #0A2B5E; padding: 15px; border-radius: 8px; border-left: 4px solid #FFFFFF;">
+  <td bgcolor="#0A2B5E" style="padding: 15px; border-radius: 8px; border-left: 4px solid #FFFFFF;">
     <h3 style="margin: 0; padding: 0; font-size: 18px;"><a href="https://github.com/k5iko945/github-readme-stats" style="color: #FFFFFF; text-decoration: none;">📁 github-readme-stats</a></h3>
     <p style="color: #E2E8F0; margin: 8px 0; font-size: 14px;">:zap: Dynamically generated stats for your github readmes</p>
     <span style="background-color: #1E3A8A; color: #FFFFFF; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: bold;">Code</span>
   </td>
 </tr>
 <tr>
-  <td style="background-color: #0A2B5E; padding: 15px; border-radius: 8px; border-left: 4px solid #FFFFFF;">
+  <td bgcolor="#0A2B5E" style="padding: 15px; border-radius: 8px; border-left: 4px solid #FFFFFF;">
     <h3 style="margin: 0; padding: 0; font-size: 18px;"><a href="https://github.com/k5iko945/eco-check" style="color: #FFFFFF; text-decoration: none;">📁 eco-check</a></h3>
     <p style="color: #E2E8F0; margin: 8px 0; font-size: 14px;">A simple tool to check if products are truly green or just greenwashed.</p>
     <span style="background-color: #1E3A8A; color: #FFFFFF; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: bold;">HTML</span>
