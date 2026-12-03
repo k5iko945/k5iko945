@@ -98,5 +98,7 @@
   <br />
   <br />
 
-  <p style="color: #FFFFFF;">Thanks for visiting! 👋</p>
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true&bg_color=0A2B5E&text_color=FFFFFF" alt="Dev Quote" />
+</div>
 </div>
