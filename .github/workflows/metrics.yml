@@ -1,5 +1,5 @@
 name: Profile metrics
-
+ 
 on:
   schedule:
     - cron: "0 */12 * * *"
