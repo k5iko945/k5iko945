@@ -17,8 +17,7 @@
 <div align="center">
   
   <!-- GitHub Stats Card -->
-  <img src="https://github-readme-stats-nine-flax-57.vercel.app/api?username=k5iko945&show_icons=true&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" alt="GitHub Stats" />
-  
+<img src="https://github-readme-stats-nine-flax-57.vercel.app/api?username=k5iko945&show_icons=true&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&v=2" alt="GitHub Stats" />  
   <br />
   <br />
 
