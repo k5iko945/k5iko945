@@ -21,7 +21,7 @@ async function updateRepos() {
 
     repos.forEach(repo => {
       repoMarkdown += `<tr>
-  <td style="background-color: #0A2B5E; padding: 15px; border-radius: 8px; border-left: 4px solid #FFFFFF;">
+  <td bgcolor="#0A2B5E" style="padding: 15px; border-radius: 8px; border-left: 4px solid #FFFFFF;">
     <h3 style="margin: 0; padding: 0; font-size: 18px;"><a href="${repo.html_url}" style="color: #FFFFFF; text-decoration: none;">📁 ${repo.name}</a></h3>
     <p style="color: #E2E8F0; margin: 8px 0; font-size: 14px;">${repo.description || 'No description provided.'}</p>
     <span style="background-color: #1E3A8A; color: #FFFFFF; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: bold;">${repo.language || 'Code'}</span>
