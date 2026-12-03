@@ -32,11 +32,15 @@
 <br />
 <br />
 
-<!-- ========================================== -->
-<!-- PART 3: CONNECT WITH ME                    -->
-<!-- ========================================== -->
 
+<!-- REPOS:START -->
+<!-- REPOS:END -->
 
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,php,html,css,mysql,git,figma&theme=dark" alt="My Skills" />
+</div>
+
+<br />
 <div align="center">
   <a href="https://www.linkedin.com/in/alexaregodos/">
     <img src="https://img.shields.io/badge/LinkedIn-0A2B5E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
