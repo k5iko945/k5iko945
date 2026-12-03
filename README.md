@@ -14,8 +14,7 @@
 <!-- ========================================== -->
 
 <p align="right">
-  <img src="https://komarev.com/ghpvc/?username=k5iko945&label=Profile%20Views&color=0A2B5E&style=flat-square" alt="Profile Views" />
-</p>
+<img src="https://komarev.com/ghpvc/?username=k5iko945&label=Profile%20Views&color=1E3A8A&label_color=0A2B5E&style=flat-square" alt="Profile Views" /></p>
 
 <div align="center">
   <!-- Stats Card (Left) -->
@@ -102,6 +101,5 @@
   <br />
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true&bg_color=0A2B5E&text_color=FFFFFF" alt="Dev Quote" />
-</div>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&bg_color=0A2B5E&text_color=FFFFFF&border=true&border_color=FFFFFF" alt="Dev Quote" /></div>
 </div>
