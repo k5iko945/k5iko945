@@ -28,7 +28,13 @@
   <!-- Activity Graph (Full Width below) -->
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=k5iko945&bg_color=0A2B5E&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true&v=5" width="98%" alt="Activity Graph" />
 </div>
-
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/k5iko945/k5iko945/output/snake.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/k5iko945/k5iko945/output/snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/k5iko945/k5iko945/output/snake.svg">
+  </picture>
+</div>
 <br />
 <br />
 
