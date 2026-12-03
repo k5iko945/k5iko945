@@ -15,7 +15,7 @@ jobs:
       - name: Generate Base Metrics
         uses: lowlighter/metrics@latest
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN }} # <--- USING YOUR PAT HERE
           filename: assets/metrics-base.svg
           template: classic
           base: header, metadata
@@ -28,7 +28,7 @@ jobs:
       - name: Generate Isocalendar Metrics
         uses: lowlighter/metrics@latest
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN }} # <--- USING YOUR PAT HERE
           filename: assets/metrics-isocalendar.svg
           template: classic
           base: ""
@@ -43,7 +43,7 @@ jobs:
       - name: Generate Languages Metrics
         uses: lowlighter/metrics@latest
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN }} # <--- USING YOUR PAT HERE
           filename: assets/metrics-languages.svg
           template: classic
           base: ""
