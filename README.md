@@ -2,6 +2,7 @@
 <!-- PART 1: THE FIGMA IMAGE (YOUR NOTEBOOK)  -->
 <!-- ========================================== -->
 <div align="center">
+  <!-- Replace with your actual Figma image file name -->
   <img src="Slide 16_9 - 1 (1).png" width="100%" alt="Blueprint Notebook Design" />
 </div>
 
@@ -9,19 +10,23 @@
 <br />
 
 <!-- ========================================== -->
-<!-- PART 2: LIVE BLUEPRINT WIDGETS             -->
+<!-- PART 2: SIDE-BY-SIDE DASHBOARD             -->
 <!-- ========================================== -->
 
-###  GitHub Analytics
 
 <div align="center">
-  <img src="assets/metrics-base.svg" width="800" alt="GitHub profile statistics" />
-  <br />
-  <br />
-  <img src="assets/metrics-isocalendar.svg" width="800" alt="Isometric commit calendar" />
-  <br />
-  <br />
-  <img src="assets/metrics-languages.svg" width="800" alt="Most-used programming languages" />
+  <!-- Stats Card (Left) -->
+  <img src="https://github-readme-stats-nine-flax-57.vercel.app/api?username=k5iko945&show_icons=true&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&v=5" width="53%" alt="GitHub Stats" />
+  
+  <!-- Top Languages Card (Right) -->
+  <img src="https://github-readme-stats-nine-flax-57.vercel.app/api/top-langs/?username=k5iko945&layout=compact&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&hide_border=true&v=5" width="42%" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <!-- Activity Graph (Full Width below) -->
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=k5iko945&bg_color=0A2B5E&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true&v=5" width="98%" alt="Activity Graph" />
 </div>
 
 <br />
@@ -31,11 +36,8 @@
 <!-- PART 3: CONNECT WITH ME                    -->
 <!-- ========================================== -->
 
-###  Connect With Me
 
 <div align="center">
-
-  <!-- Replace the URLs inside the parentheses with your actual profile links -->
   <a href="https://www.linkedin.com/in/alexaregodos/">
     <img src="https://img.shields.io/badge/LinkedIn-0A2B5E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -45,7 +47,6 @@
   <a href="mailto:regodos.alexa@gmail.com">
     <img src="https://img.shields.io/badge/Email-0A2B5E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-
 </div>
 
 <br />
@@ -55,11 +56,8 @@
 <!-- PART 4: SUPPORT ME / FOOTER                -->
 <!-- ========================================== -->
 
-###  Support Me
 
 <div align="center">
-  
-  <!-- Replace with your Buy Me a Coffee link -->
   <a href="https://ko-fi.com/lielregodos#payment-widget">
     <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-0A2B5E?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me A Coffee" />
   </a>
@@ -67,6 +65,5 @@
   <br />
   <br />
 
-  <p style="color: #FFFFFF;">Thanks for visiting! </p>
-
+  <p style="color: #FFFFFF;">Thanks for visiting! 👋</p>
 </div>
