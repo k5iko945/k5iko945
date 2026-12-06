@@ -8,50 +8,30 @@
 
 <br />
 
-## Current Focus
-
-<!-- PROFILE:FOCUS:START -->
-<p><strong>Current focus:</strong> Building practical web projects and sharing the process.</p>
-<!-- PROFILE:FOCUS:END -->
-
-Edit [`profile/current-focus.json`](profile/current-focus.json) to update your focus and add milestones with `title` and `status` fields.
-
-## Recent Project Activity
-
-<!-- PROFILE:RECENT:START -->
-<ul>
-<li><a href="https://github.com/k5iko945/eco-check">eco-check</a> — updated 2026-10-09 · HTML</li>
-</ul>
-<!-- PROFILE:RECENT:END -->
-
-Activity is based on public repository push dates and refreshes daily or when this profile repository changes.
-
-## Daily GitHub Streak
-
-<div align="center">
-  <img src="./assets/cat-streak.svg" width="100%" alt="Black cat showing my GitHub contribution streak" />
-</div>
-
-The cat counts consecutive calendar days with GitHub-recorded contributions, including private activity as aggregate counts only when private contribution counts are enabled on GitHub. The `METRICS_TOKEN` Actions secret needs the `read:user` scope for private contributions to be included. It refreshes hourly; GitHub Actions can be delayed, so this is not a live clock.
-
-<br />
-
 <!-- ========================================== -->
 <!-- PART 2: THE CORE DASHBOARD                 -->
 <!-- ========================================== -->
 
 <div align="center">
   <!-- Stats Card (Left) -->
-  <img src="./assets/metrics-base.svg" width="49%" alt="GitHub profile metrics" />
+  <img src="https://github-readme-stats-nine-flax-57.vercel.app/api?username=k5iko945&show_icons=true&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&v=8" width="49%" alt="GitHub Stats" />
   
   <!-- Top Languages Card (Right) -->
-  <img src="./assets/metrics-languages.svg" width="49%" alt="Most used programming languages" />
+  <img src="https://github-readme-stats-nine-flax-57.vercel.app/api/top-langs/?username=k5iko945&layout=compact&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&hide_border=true&v=8" width="49%" alt="Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/metrics-isocalendar.svg" width="100%" alt="GitHub contribution calendar" />
+  <!-- Activity Graph -->
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=k5iko945&bg_color=0A2B5E&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true&v=8" width="100%" alt="Activity Graph" />
+</div>
+
+<br />
+<br />
+
+<div align="center">
+  <img src="./assets/cat-streak.svg" width="100%" alt="GitHub contribution streak" />
 </div>
 
 <br />

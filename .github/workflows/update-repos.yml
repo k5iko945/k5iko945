@@ -1,11 +1,9 @@
 name: Update Recent Repositories
 
 on:
-  push:
-    branches: ["main"]
   schedule:
-    - cron: '0 0 * * *'
-  workflow_dispatch:
+    - cron: '0 0 * * *' # Runs every day at midnight UTC
+  workflow_dispatch: # Allows you to run it manually
 
 permissions:
   contents: write
@@ -29,12 +27,7 @@ jobs:
 
       - name: Commit and Push Changes
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
           git add README.md
-          if git diff --cached --quiet; then
-            echo "No profile changes to commit."
-          else
-            git commit -m "docs: refresh profile activity"
-            git push
-          fi
+          git diff --quiet && git diff --staged --quiet || (git commit -m "docs: auto-update recent repositories" && git push)

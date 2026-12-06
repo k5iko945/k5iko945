@@ -6,13 +6,19 @@ const timezone = 'Asia/Manila';
 const outputPath = path.join('assets', 'cat-streak.svg');
 const graphqlEndpoint = 'https://api.github.com/graphql';
 
+const profileCreatedQuery = `
+  query($login: String!) {
+    user(login: $login) {
+      createdAt
+    }
+  }
+`;
+
 const contributionQuery = `
   query($login: String!, $from: DateTime!, $to: DateTime!) {
     user(login: $login) {
-      createdAt
       contributionsCollection(from: $from, to: $to) {
         contributionCalendar {
-          totalContributions
           weeks {
             contributionDays {
               date
@@ -158,45 +164,72 @@ function renderCatStreakSvg({ days, totalContributions, updatedAt, today }) {
 }
 
 async function fetchContributionCalendar(token, now = new Date()) {
-  const response = await fetch(graphqlEndpoint, {
-    method: 'POST',
-    headers: {
-      Accept: 'application/vnd.github+json',
-      Authorization: `Bearer ${token}`,
-      'Content-Type': 'application/json',
-      'User-Agent': username
-    },
-    body: JSON.stringify({
-      query: contributionQuery,
-      variables: {
-        login: username,
-        from: new Date('2000-01-01T00:00:00Z').toISOString(),
-        to: now.toISOString()
+  async function queryGitHub(query, variables) {
+    const response = await fetch(graphqlEndpoint, {
+      method: 'POST',
+      headers: {
+        Accept: 'application/vnd.github+json',
+        Authorization: `Bearer ${token}`,
+        'Content-Type': 'application/json',
+        'User-Agent': username
+      },
+      body: JSON.stringify({ query, variables }),
+      signal: AbortSignal.timeout(30000)
+    });
+
+    if (!response.ok) {
+      throw new Error(`GitHub GraphQL API error: ${response.status} ${response.statusText}`);
+    }
+
+    const result = await response.json();
+    if (result.errors?.length) {
+      throw new Error(`GitHub GraphQL API rejected the contribution query: ${result.errors[0].message}`);
+    }
+    return result.data;
+  }
+
+  const profile = await queryGitHub(profileCreatedQuery, { login: username });
+  const createdAt = profile?.user?.createdAt;
+  if (!createdAt || !Number.isFinite(Date.parse(createdAt))) {
+    throw new Error(`No account creation date was returned for ${username}.`);
+  }
+
+  const daysByDate = new Map();
+  const dayInMilliseconds = 86400000;
+  let from = new Date(`${createdAt.slice(0, 10)}T00:00:00Z`);
+
+  while (from <= now) {
+    const to = new Date(Math.min(from.getTime() + 365 * dayInMilliseconds - 1000, now.getTime()));
+    const data = await queryGitHub(contributionQuery, {
+      login: username,
+      from: from.toISOString(),
+      to: to.toISOString()
+    });
+    const calendar = data?.user?.contributionsCollection?.contributionCalendar;
+
+    if (!calendar || !Array.isArray(calendar.weeks)) {
+      throw new Error(`No contribution calendar was returned for ${username}.`);
+    }
+
+    for (const day of calendar.weeks.flatMap((week) => week.contributionDays || [])) {
+      const previousCount = daysByDate.get(day.date);
+      if (previousCount === undefined || day.contributionCount > previousCount) {
+        daysByDate.set(day.date, day.contributionCount);
       }
-    }),
-    signal: AbortSignal.timeout(30000)
-  });
+    }
 
-  if (!response.ok) {
-    throw new Error(`GitHub GraphQL API error: ${response.status} ${response.statusText}`);
+    from = new Date(to.getTime() + 1000);
   }
 
-  const result = await response.json();
-  if (result.errors?.length) {
-    throw new Error(`GitHub GraphQL API rejected the contribution query: ${result.errors[0].message}`);
+  const days = [...daysByDate].map(([date, contributionCount]) => ({ date, contributionCount }));
+  if (!days.length) {
+    throw new Error('GitHub returned an empty contribution calendar.');
   }
 
-  const calendar = result.data?.user?.contributionsCollection?.contributionCalendar;
-  if (!calendar || !Array.isArray(calendar.weeks)) {
-    throw new Error(`No contribution calendar was returned for ${username}.`);
-  }
-
-  const days = calendar.weeks.flatMap((week) => week.contributionDays || []);
-  if (!days.length || !Number.isInteger(calendar.totalContributions)) {
-    throw new Error('GitHub returned an incomplete contribution calendar.');
-  }
-
-  return { days, totalContributions: calendar.totalContributions };
+  return {
+    days,
+    totalContributions: days.reduce((total, day) => total + day.contributionCount, 0)
+  };
 }
 
 async function generateCatStreak() {
@@ -207,10 +240,16 @@ async function generateCatStreak() {
 
   const now = new Date();
   const contributionData = await fetchContributionCalendar(token, now);
+  const today = new Intl.DateTimeFormat('en-CA', {
+    timeZone: timezone,
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  }).format(now);
   const svg = renderCatStreakSvg({
     ...contributionData,
     updatedAt: now,
-    today: now.toISOString().slice(0, 10)
+    today
   });
 
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });
