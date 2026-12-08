@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="title description">
   <title id="title">Black cat GitHub contribution streak</title>
-  <desc id="description">A curious black cat. Current streak 6 days, longest streak 6 days, and 417 total GitHub contributions.</desc>
+  <desc id="description">A curious black cat. Current streak 6 days, longest streak 6 days, and 427 total GitHub contributions.</desc>
   <rect width="900" height="260" rx="22" fill="#0A2B5E"/>
   <circle cx="150" cy="130" r="95" fill="#12396f"/>
   <path d="M122 187 C78 193 82 226 119 218 C139 213 135 197 123 198" fill="none" stroke="#080b12" stroke-width="17" stroke-linecap="round"/>
@@ -19,6 +19,6 @@
   <text x="636" y="129" fill="#93c5fd" font-family="Arial, sans-serif" font-size="13" font-weight="700">LONGEST</text>
   <text x="636" y="158" fill="#ffffff" font-family="Arial, sans-serif" font-size="24" font-weight="700">6 days</text>
   <text x="756" y="129" fill="#93c5fd" font-family="Arial, sans-serif" font-size="13" font-weight="700">TODAY</text>
-  <text x="756" y="158" fill="#ffffff" font-family="Arial, sans-serif" font-size="24" font-weight="700">65</text>
-  <text x="310" y="218" fill="#c5d9ff" font-family="Arial, sans-serif" font-size="14">417 total contributions · updated Dec 8, 2026, 8:45 PM PHT</text>
+  <text x="756" y="158" fill="#ffffff" font-family="Arial, sans-serif" font-size="24" font-weight="700">75</text>
+  <text x="310" y="218" fill="#c5d9ff" font-family="Arial, sans-serif" font-size="14">427 total contributions · updated Dec 8, 2026, 9:51 PM PHT</text>
 </svg>
