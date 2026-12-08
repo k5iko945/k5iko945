@@ -104,6 +104,7 @@
 <div align="center">
   <a href="https://ko-fi.com/lielregodos#payment-widget">
     <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-0A2B5E?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me A Coffee" />
+    [![Ko-fi](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20My%20Work-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/yourusername)
   </a>
   <br /><br />
   <p style="color: #FFFFFF;">Thanks for visiting! 👋</p>
