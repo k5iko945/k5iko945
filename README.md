@@ -43,22 +43,27 @@
 
 ### Featured Projects
 
+<!-- ========================================== -->
+<!-- PART 3: ADVANCED PROJECT CARDS             -->
+<!-- ========================================== -->
+
+### Featured Projects
+
 <div align="center">
-  <!-- These use the API to force the blueprint blue background -->
   <a href="https://liel-resume-generator.vercel.app/">
-    <img src="assets/resume-blueprint.png&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
+    <img src="assets/resume-blueprint.png" width="49%" alt="Résumé Blueprint" />
   </a>
   <a href="https://liel-cert-blueprint.vercel.app/">
-    <img src="assets/cert-blueprint.png&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
+    <img src="assets/cert-blueprint.png" width="49%" alt="Cert Blueprint" />
   </a>
   <a href="https://draftlab-blush.vercel.app/">
-    <img src="assets/draftlab.jpg&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
+    <img src="assets/draftlab.jpg" width="49%" alt="DraftLab" />
   </a>
-  <a href="">
-    <img src="assets/millielstudio.jpg&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
+  <a href="YOUR_LIVE_OR_REPO_URL_HERE">
+    <img src="assets/milliestudio.jpg" width="49%" alt="MillieStudio" />
   </a>
   <a href="https://github.com/k5iko945/eco-check">
-    <img src="assets/ecocheck.png&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
+    <img src="assets/ecocheck.png" width="49%" alt="Eco-Check" />
   </a>
 </div>
 
