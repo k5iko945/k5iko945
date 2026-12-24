@@ -36,14 +36,18 @@
 
 <br />
 <br />
-<!-- ========================================== -->
-<!-- PART 3: ADVANCED PROJECT CARDS             -->
-<!-- ========================================== -->
-
 ### Featured Projects
 
 <div align="center">
-  <!-- Local screenshots: NO &bg_color params -->
+  <!-- API pin cards (force blueprint blue) -->
+  <a href="https://github.com/k5iko945/eco-check">
+    <img src="https://github-readme-stats-nine-flax-57.vercel.app/api/pin/?username=k5iko945&repo=eco-check&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
+  </a>
+  <a href="https://github.com/k5iko945/github-readme-stats">
+    <img src="https://github-readme-stats-nine-flax-57.vercel.app/api/pin/?username=k5iko945&repo=github-readme-stats&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
+  </a>
+
+  <!-- Local screenshots -->
   <a href="https://liel-resume-generator.vercel.app/">
     <img src="assets/resume-blueprint.png" width="49%" alt="Résumé Blueprint" />
   </a>
@@ -54,12 +58,8 @@
     <img src="assets/draftlab.jpg" width="49%" alt="DraftLab" />
   </a>
 
-  <!-- MillieStudio: no URL yet, so no <a> wrapper -->
+  <!-- No URL yet -->
   <img src="assets/millielstudio.jpg" width="49%" alt="MillieStudio" />
-
-  <a href="https://github.com/k5iko945/eco-check">
-    <img src="assets/ecocheck.png" width="49%" alt="Eco-Check" />
-  </a>
 </div>
 
 <br />
