@@ -37,21 +37,13 @@
 <br />
 <br />
 
+<!-- ========================================== -->
+<!-- PART 3: ADVANCED PROJECT CARDS             -->
+<!-- ========================================== -->
 
 ### Featured Projects
 
 <div align="center">
-  <!-- API pin cards -->
-  <a href="https://github.com/k5iko945/eco-check">
-    <img align="top" src="https://github-readme-stats-nine-flax-57.vercel.app/api/pin/?username=k5iko945&repo=eco-check&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&description_lines_count=2" width="49%" />
-  </a>
-  <a href="https://github.com/k5iko945/github-readme-stats">
-    <img align="top" src="https://github-readme-stats-nine-flax-57.vercel.app/api/pin/?username=k5iko945&repo=github-readme-stats&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&description_lines_count=2" width="49%" />
-  </a>
-</div>
-
-<div align="center">
-  <!-- Local screenshots -->
   <a href="https://liel-resume-generator.vercel.app/">
     <img align="top" src="assets/resume-blueprint.png" width="49%" alt="Résumé Blueprint" />
   </a>
@@ -73,6 +65,10 @@
     <img align="top" src="assets/ecocheck.png" width="49%" alt="Eco-Check" />
   </a>
 </div>
+
+<br />
+<br />
+
 
 <!-- ========================================== -->
 <!-- PART 4: TECH STACK & SNAKE                 -->
