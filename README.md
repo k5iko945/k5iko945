@@ -54,7 +54,7 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/k5iko945/eco-check">
+  <a href="https://k5iko945.github.io/eco-check/">
     <img align="top" src="assets/ecocheck.png" width="49%" alt="Eco-Check" />
   </a>
   <!-- No URL yet -->
