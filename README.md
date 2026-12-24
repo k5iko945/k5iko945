@@ -2,7 +2,7 @@
 <!-- PART 1: THE FIGMA IMAGE (YOUR NOTEBOOK)  -->
 <!-- ========================================== -->
 <div align="center">
-  <!-- YOU MUST EXPORT YOUR FIGMA IMAGE AND REPLACE THIS FILENAME -->
+  <!-- Tip: renaming this file to assets/notebook.png avoids issues with spaces/parentheses -->
   <img src="Slide 16_9 - 1 (1).png" width="100%" alt="Blueprint Notebook Design" />
 </div>
 
@@ -14,10 +14,10 @@
 
 <div align="center">
   <!-- Stats Card (Left) -->
-  <img src="https://github-readme-stats-nine-flax-57.vercel.app/api?username=k5iko945&show_icons=true&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&v=8" width="49%" alt="GitHub Stats" />
+  <img align="top" src="https://github-readme-stats-nine-flax-57.vercel.app/api?username=k5iko945&show_icons=true&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&card_width=495&height=195&v=8" width="49%" alt="GitHub Stats" />
   
   <!-- Top Languages Card (Right) -->
-  <img src="https://github-readme-stats-nine-flax-57.vercel.app/api/top-langs/?username=k5iko945&layout=compact&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&hide_border=true&v=8" width="49%" alt="Top Languages" />
+  <img align="top" src="https://github-readme-stats-nine-flax-57.vercel.app/api/top-langs/?username=k5iko945&layout=compact&langs_count=6&bg_color=0A2B5E&title_color=FFFFFF&hide_border=true&card_width=495&height=195&v=8" width="49%" alt="Top Languages" />
 </div>
 
 <br />
@@ -40,7 +40,6 @@
 <!-- ========================================== -->
 <!-- PART 3: ADVANCED PROJECT CARDS             -->
 <!-- ========================================== -->
-
 
 ### Featured Projects
 
@@ -118,7 +117,6 @@
 <div align="center">
   <a href="https://ko-fi.com/lielregodos#payment-widget">
     <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-0A2B5E?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me A Coffee" />
-  
   </a>
   <br /><br />
   <p style="color: #FFFFFF;">Thanks for visiting! 👋</p>
