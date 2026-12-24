@@ -41,10 +41,6 @@
 <!-- PART 3: ADVANCED PROJECT CARDS             -->
 <!-- ========================================== -->
 
-<!-- ========================================== -->
-<!-- PART 3: ADVANCED PROJECT CARDS             -->
-<!-- ========================================== -->
-
 ### Featured Projects
 
 <div align="center">
@@ -57,7 +53,7 @@
   <a href="https://draftlab-blush.vercel.app/">
     <img src="assets/draftlab.jpg" width="49%" alt="DraftLab" />
   </a>
-  <a href="YOUR_LIVE_OR_REPO_URL_HERE">
+  <a href="">
     <img src="assets/milliestudio.jpg" width="49%" alt="MillieStudio" />
   </a>
   <a href="https://github.com/k5iko945/eco-check">
