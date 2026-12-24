@@ -45,11 +45,20 @@
 
 <div align="center">
   <!-- These use the API to force the blueprint blue background -->
-  <a href="https://github.com/k5iko945/eco-check">
-    <img src="https://github-readme-stats-nine-flax-57.vercel.app/api/pin/?username=k5iko945&repo=eco-check&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
+  <a href="https://liel-resume-generator.vercel.app/">
+    <img src="assets/resume-blueprint.png&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
   </a>
-  <a href="https://github.com/k5iko945/github-readme-stats">
-    <img src="https://github-readme-stats-nine-flax-57.vercel.app/api/pin/?username=k5iko945&repo=github-readme-stats&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
+  <a href="https://liel-cert-blueprint.vercel.app/">
+    <img src="assets/cert-blueprint.png&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
+  </a>
+  <a href="https://draftlab-blush.vercel.app/">
+    <img src="assets/draftlab.jpg&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
+  </a>
+  <a href="">
+    <img src="assets/millielstudio.jpg&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
+  </a>
+  <a href="https://github.com/k5iko945/eco-check">
+    <img src="assets/ecocheck.png&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
   </a>
 </div>
 
