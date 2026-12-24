@@ -41,32 +41,38 @@
 ### Featured Projects
 
 <div align="center">
-<div align="center">
+  <!-- API pin cards -->
   <a href="https://github.com/k5iko945/eco-check">
-    <img src="https://github-readme-stats-nine-flax-57.vercel.app/api/pin/?username=k5iko945&repo=eco-check&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&description_lines_count=2" width="49%" />
+    <img align="top" src="https://github-readme-stats-nine-flax-57.vercel.app/api/pin/?username=k5iko945&repo=eco-check&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&description_lines_count=2" width="49%" />
   </a>
   <a href="https://github.com/k5iko945/github-readme-stats">
-    <img src="https://github-readme-stats-nine-flax-57.vercel.app/api/pin/?username=k5iko945&repo=github-readme-stats&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&description_lines_count=2" width="49%" />
+    <img align="top" src="https://github-readme-stats-nine-flax-57.vercel.app/api/pin/?username=k5iko945&repo=github-readme-stats&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&description_lines_count=2" width="49%" />
   </a>
 </div>
 
+<div align="center">
   <!-- Local screenshots -->
   <a href="https://liel-resume-generator.vercel.app/">
-    <img src="assets/resume-blueprint.png" width="49%" alt="Résumé Blueprint" />
+    <img align="top" src="assets/resume-blueprint.png" width="49%" alt="Résumé Blueprint" />
   </a>
   <a href="https://liel-cert-blueprint.vercel.app/">
-    <img src="assets/cert-blueprint.png" width="49%" alt="Cert Blueprint" />
+    <img align="top" src="assets/cert-blueprint.png" width="49%" alt="Cert Blueprint" />
   </a>
-  <a href="https://draftlab-blush.vercel.app/">
-    <img src="assets/draftlab.jpg" width="49%" alt="DraftLab" />
-  </a>
-
-  <!-- No URL yet -->
-  <img src="assets/millielstudio.jpg" width="49%" alt="MillieStudio" />
 </div>
 
-<br />
-<br />
+<div align="center">
+  <a href="https://draftlab-blush.vercel.app/">
+    <img align="top" src="assets/draftlab.jpg" width="49%" alt="DraftLab" />
+  </a>
+  <!-- No URL yet -->
+  <img align="top" src="assets/millielstudio.jpg" width="49%" alt="MillieStudio" />
+</div>
+
+<div align="center">
+  <a href="https://github.com/k5iko945/eco-check">
+    <img align="top" src="assets/ecocheck.png" width="49%" alt="Eco-Check" />
+  </a>
+</div>
 
 <!-- ========================================== -->
 <!-- PART 4: TECH STACK & SNAKE                 -->
