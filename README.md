@@ -36,7 +36,6 @@
 
 <br />
 <br />
-
 <!-- ========================================== -->
 <!-- PART 3: ADVANCED PROJECT CARDS             -->
 <!-- ========================================== -->
@@ -44,6 +43,7 @@
 ### Featured Projects
 
 <div align="center">
+  <!-- Local screenshots: NO &bg_color params -->
   <a href="https://liel-resume-generator.vercel.app/">
     <img src="assets/resume-blueprint.png" width="49%" alt="Résumé Blueprint" />
   </a>
@@ -53,9 +53,10 @@
   <a href="https://draftlab-blush.vercel.app/">
     <img src="assets/draftlab.jpg" width="49%" alt="DraftLab" />
   </a>
-  <a href="">
-    <img src="assets/milliestudio.jpg" width="49%" alt="MillieStudio" />
-  </a>
+
+  <!-- MillieStudio: no URL yet, so no <a> wrapper -->
+  <img src="assets/millielstudio.jpg" width="49%" alt="MillieStudio" />
+
   <a href="https://github.com/k5iko945/eco-check">
     <img src="assets/ecocheck.png" width="49%" alt="Eco-Check" />
   </a>
