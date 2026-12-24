@@ -14,13 +14,13 @@
 
 <div align="center">
   <!-- Stats Card (Left) -->
-  <img align="top" src="https://github-readme-stats-nine-flax-57.vercel.app/api?username=k5iko945&show_icons=true&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&card_width=495&height=195&v=8" width="49%" alt="GitHub Stats" />
+  <img align="top" src="https://github-readme-stats-nine-flax-57.vercel.app/api?username=k5iko945&show_icons=true&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&card_width=495&height=195&v=9" width="49%" alt="GitHub Stats" />
   
   <!-- Top Languages Card (Right) -->
-  <img align="top" src="https://github-readme-stats-nine-flax-57.vercel.app/api/top-langs/?username=k5iko945&layout=compact&langs_count=6&bg_color=0A2B5E&title_color=FFFFFF&hide_border=true&card_width=495&height=195&v=8" width="49%" alt="Top Languages" />
+  <img align="top" src="https://github-readme-stats-nine-flax-57.vercel.app/api/top-langs/?username=k5iko945&layout=compact&langs_count=8&bg_color=0A2B5E&title_color=FFFFFF&hide_border=true&card_width=495&v=9" width="49%" alt="Top Languages" />
 </div>
 
-<br />
+<br/>
 
 <div align="center">
   <!-- Activity Graph -->
