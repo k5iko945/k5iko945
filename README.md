@@ -41,6 +41,7 @@
 <!-- PART 3: ADVANCED PROJECT CARDS             -->
 <!-- ========================================== -->
 
+
 ### Featured Projects
 
 <div align="center">
@@ -53,22 +54,21 @@
 </div>
 
 <div align="center">
-  <a href="https://draftlab-blush.vercel.app/">
-    <img align="top" src="assets/draftlab.jpg" width="49%" alt="DraftLab" />
+  <a href="https://github.com/k5iko945/eco-check">
+    <img align="top" src="assets/ecocheck.png" width="49%" alt="Eco-Check" />
   </a>
   <!-- No URL yet -->
   <img align="top" src="assets/millielstudio.jpg" width="49%" alt="MillieStudio" />
 </div>
 
 <div align="center">
-  <a href="https://github.com/k5iko945/eco-check">
-    <img align="top" src="assets/ecocheck.png" width="49%" alt="Eco-Check" />
+  <a href="https://draftlab-blush.vercel.app/">
+    <img align="top" src="assets/draftlab.jpg" width="49%" alt="DraftLab" />
   </a>
 </div>
 
 <br />
 <br />
-
 
 <!-- ========================================== -->
 <!-- PART 4: TECH STACK & SNAKE                 -->
