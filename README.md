@@ -41,13 +41,14 @@
 ### Featured Projects
 
 <div align="center">
-  <!-- API pin cards (force blueprint blue) -->
+<div align="center">
   <a href="https://github.com/k5iko945/eco-check">
-    <img src="https://github-readme-stats-nine-flax-57.vercel.app/api/pin/?username=k5iko945&repo=eco-check&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
+    <img src="https://github-readme-stats-nine-flax-57.vercel.app/api/pin/?username=k5iko945&repo=eco-check&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&description_lines_count=2" width="49%" />
   </a>
   <a href="https://github.com/k5iko945/github-readme-stats">
-    <img src="https://github-readme-stats-nine-flax-57.vercel.app/api/pin/?username=k5iko945&repo=github-readme-stats&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true" width="49%" />
+    <img src="https://github-readme-stats-nine-flax-57.vercel.app/api/pin/?username=k5iko945&repo=github-readme-stats&bg_color=0A2B5E&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&hide_border=true&description_lines_count=2" width="49%" />
   </a>
+</div>
 
   <!-- Local screenshots -->
   <a href="https://liel-resume-generator.vercel.app/">
