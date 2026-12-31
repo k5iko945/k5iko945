@@ -62,17 +62,23 @@
 </div>
 
 <div align="center">
+  <a href="https://lilo-vinyl-site.vercel.app/">
+    <img align="top" src="assets/lilo-vinyl.jpg" width="49%" alt="05 Lilo Vinyl" />
+  </a>
   <!-- Private work: preview is blurred on purpose -->
-  <img align="top" src="assets/ustp-bsce-tracker-private.png" width="49%" alt="05 BSCE Curriculum &amp; Enrollment Tracker (private work)" />
-  <!-- Capstone in progress: no public link yet -->
-  <img align="top" src="assets/capstone-pos.svg" width="49%" alt="06 POS, Sales &amp; Inventory Forecasting System (capstone)" />
+  <img align="top" src="assets/ustp-bsce-tracker-private.png" width="49%" alt="06 BSCE Curriculum &amp; Enrollment Tracker (private work)" />
 </div>
 
 <div align="center">
+  <!-- Capstone in progress: no public link yet -->
+  <img align="top" src="assets/capstone-pos.svg" width="49%" alt="07 POS, Sales &amp; Inventory Forecasting System (capstone)" />
   <!-- No URL yet -->
-  <img align="top" src="assets/millielstudio.jpg" width="49%" alt="07 MillielStudio" />
+  <img align="top" src="assets/millielstudio.jpg" width="49%" alt="08 MillielStudio" />
+</div>
+
+<div align="center">
   <a href="https://k5iko945.github.io/eco-check/">
-    <img align="top" src="assets/ecocheck.png" width="49%" alt="08 Eco-Check" />
+    <img align="top" src="assets/ecocheck.png" width="49%" alt="09 Eco-Check" />
   </a>
 </div>
 
@@ -83,10 +89,11 @@
   <b>02</b> · <a href="https://liel-cert-blueprint.vercel.app/">Cert Blueprint</a> − Live<br />
   <b>03</b> · <a href="https://draftlab-blush.vercel.app/">DraftLab</a> − Live<br />
   <b>04</b> · <a href="https://lilo-for-kids.vercel.app/">Lilo for Kids</a> − Live<br />
-  <b>05</b> · BSCE Curriculum &amp; Enrollment Tracker − Private Work (Google Sheets)<br />
-  <b>06</b> · POS, Sales &amp; Inventory Forecasting System − Capstone, In Progress<br />
-  <b>07</b> · MillielStudio − Work in Progress<br />
-  <b>08</b> · <a href="https://k5iko945.github.io/eco-check/">Eco-Check</a> − Work in Progress
+  <b>05</b> · <a href="https://lilo-vinyl-site.vercel.app/">Lilo Vinyl</a> − Live (Windows App)<br />
+  <b>06</b> · BSCE Curriculum &amp; Enrollment Tracker − Private Work (Google Sheets)<br />
+  <b>07</b> · POS, Sales &amp; Inventory Forecasting System − Capstone, In Progress<br />
+  <b>08</b> · MillielStudio − Work in Progress<br />
+  <b>09</b> · <a href="https://k5iko945.github.io/eco-check/">Eco-Check</a> − Work in Progress
 </p>
 
 <br />
