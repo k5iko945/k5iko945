@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <pattern id="minor" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.75"/>
+    </pattern>
+    <pattern id="major" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="80" height="80" fill="url(#minor)"/>
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d3b82"/>
+      <stop offset="100%" stop-color="#071b3d"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#major)"/>
+
+  <!-- Sheet Frame -->
+  <rect x="16" y="16" width="608" height="368" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.2"/>
+  <path d="M16 32 L16 16 L32 16 M608 16 L624 16 L624 32 M16 368 L16 384 L32 384 M608 384 L624 384 L624 368" fill="none" stroke="#ffffff" stroke-width="2"/>
+
+  <!-- Header Label -->
+  <text x="36" y="46" fill="#7dd3fc" font-family="monospace" font-size="11" letter-spacing="2">CAPSTONE // MSME FORECASTING BLUEPRINT</text>
+  <text x="604" y="46" text-anchor="end" fill="#ffffff" fill-opacity="0.65" font-family="monospace" font-size="10" letter-spacing="1.5">y = mx + b</text>
+  <line x1="32" y1="58" x2="608" y2="58" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+
+  <!-- POS Terminal Wireframe (Left) -->
+  <g transform="translate(40, 84)">
+    <rect x="0" y="0" width="190" height="220" rx="4" fill="#092145" fill-opacity="0.7" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <rect x="14" y="14" width="162" height="28" rx="2" fill="#12499e" fill-opacity="0.5" stroke="#7dd3fc" stroke-width="1"/>
+    <text x="24" y="32" fill="#ffffff" font-family="monospace" font-size="11">POS TERMINAL // 01</text>
+
+    <!-- Line items -->
+    <g stroke="#ffffff" stroke-opacity="0.35" stroke-width="1">
+      <line x1="14" y1="60" x2="176" y2="60"/>
+      <line x1="14" y1="84" x2="176" y2="84"/>
+      <line x1="14" y1="108" x2="176" y2="108"/>
+      <line x1="14" y1="132" x2="176" y2="132"/>
+    </g>
+    <g fill="#ffffff" fill-opacity="0.8" font-family="monospace" font-size="9">
+      <text x="16" y="75">SKU-104   QTY 4</text>
+      <text x="16" y="99">SKU-208   QTY 2</text>
+      <text x="16" y="123">SKU-312   QTY 7</text>
+    </g>
+
+    <!-- Keypad -->
+    <g fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1">
+      <rect x="14" y="148" width="48" height="22" rx="2"/>
+      <rect x="71" y="148" width="48" height="22" rx="2"/>
+      <rect x="128" y="148" width="48" height="22" rx="2"/>
+      <rect x="14" y="180" width="105" height="24" rx="2" fill="#7dd3fc" fill-opacity="0.22" stroke="#7dd3fc"/>
+      <rect x="128" y="180" width="48" height="24" rx="2"/>
+    </g>
+    <text x="66" y="196" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="10">CHECKOUT</text>
+  </g>
+
+  <!-- Demand Forecasting Chart (Right) -->
+  <g transform="translate(260, 84)">
+    <rect x="0" y="0" width="340" height="220" rx="4" fill="#092145" fill-opacity="0.7" stroke="#ffffff" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="16" y="26" fill="#ffffff" font-family="monospace" font-size="11">DEMAND FORECAST &amp; REPLENISHMENT</text>
+
+    <!-- Axes -->
+    <line x1="36" y1="46" x2="36" y2="184" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.2"/>
+    <line x1="36" y1="184" x2="316" y2="184" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.2"/>
+
+    <!-- Replenishment threshold dashed line -->
+    <line x1="36" y1="112" x2="316" y2="112" stroke="#7dd3fc" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <text x="312" y="106" text-anchor="end" fill="#7dd3fc" font-family="monospace" font-size="9">REORDER POINT</text>
+
+    <!-- Inventory Bars -->
+    <g fill="#7dd3fc" fill-opacity="0.25" stroke="#ffffff" stroke-opacity="0.75" stroke-width="1">
+      <rect x="52" y="150" width="24" height="34"/>
+      <rect x="92" y="138" width="24" height="46"/>
+      <rect x="132" y="128" width="24" height="56"/>
+      <rect x="172" y="104" width="24" height="80"/>
+      <rect x="212" y="92" width="24" height="92" stroke-dasharray="3 2" fill="#ffffff" fill-opacity="0.12"/>
+      <rect x="252" y="74" width="24" height="110" stroke-dasharray="3 2" fill="#ffffff" fill-opacity="0.12"/>
+    </g>
+
+    <!-- Linear Regression Trendline -->
+    <line x1="48" y1="158" x2="296" y2="62" stroke="#ffffff" stroke-width="2.4"/>
+    <g fill="#0a2452" stroke="#ffffff" stroke-width="1.8">
+      <circle cx="64" cy="152" r="4"/>
+      <circle cx="104" cy="136" r="4"/>
+      <circle cx="144" cy="121" r="4"/>
+      <circle cx="184" cy="105" r="4"/>
+      <circle cx="224" cy="90" r="4" stroke="#7dd3fc"/>
+      <circle cx="264" cy="74" r="4" stroke="#7dd3fc"/>
+    </g>
+
+    <text x="36" y="204" fill="#ffffff" fill-opacity="0.6" font-family="monospace" font-size="9">ACTUAL SALES</text>
+    <text x="316" y="204" text-anchor="end" fill="#7dd3fc" font-family="monospace" font-size="9">PREDICTED DEMAND →</text>
+  </g>
+
+  <!-- Bottom dimension / title block -->
+  <g stroke="#ffffff" stroke-opacity="0.35" stroke-width="1">
+    <line x1="40" y1="336" x2="600" y2="336"/>
+    <line x1="40" y1="328" x2="40" y2="344"/>
+    <line x1="230" y1="328" x2="230" y2="344"/>
+    <line x1="260" y1="328" x2="260" y2="344"/>
+    <line x1="600" y1="328" x2="600" y2="344"/>
+  </g>
+  <text x="40" y="362" fill="#ffffff" fill-opacity="0.7" font-family="monospace" font-size="10" letter-spacing="1.5">MODULE: POS + SALES + INVENTORY</text>
+  <text x="600" y="362" text-anchor="end" fill="#7dd3fc" font-family="monospace" font-size="10" letter-spacing="1.5">LINEAR REGRESSION MODEL</text>
+</svg>

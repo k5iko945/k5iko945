@@ -45,26 +45,49 @@
 
 <div align="center">
   <a href="https://liel-resume-generator.vercel.app/">
-    <img align="top" src="assets/resume-blueprint.png" width="49%" alt="Résumé Blueprint" />
+    <img align="top" src="assets/resume-blueprint.png" width="49%" alt="01 Résumé Blueprint" />
   </a>
   <a href="https://liel-cert-blueprint.vercel.app/">
-    <img align="top" src="assets/cert-blueprint.png" width="49%" alt="Cert Blueprint" />
+    <img align="top" src="assets/cert-blueprint.png" width="49%" alt="02 Cert Blueprint" />
   </a>
-</div>
-
-<div align="center">
-  <a href="https://k5iko945.github.io/eco-check/">
-    <img align="top" src="assets/ecocheck.png" width="49%" alt="Eco-Check" />
-  </a>
-  <!-- No URL yet -->
-  <img align="top" src="assets/millielstudio.jpg" width="49%" alt="MillieStudio" />
 </div>
 
 <div align="center">
   <a href="https://draftlab-blush.vercel.app/">
-    <img align="top" src="assets/draftlab.jpg" width="49%" alt="DraftLab" />
+    <img align="top" src="assets/draftlab.jpg" width="49%" alt="03 DraftLab" />
+  </a>
+  <a href="https://lilo-for-kids.vercel.app/">
+    <img align="top" src="assets/lilo-for-kids.svg" width="49%" alt="04 Lilo for Kids" />
   </a>
 </div>
+
+<div align="center">
+  <!-- Private work: preview is blurred on purpose -->
+  <img align="top" src="assets/ustp-bsce-tracker-private.png" width="49%" alt="05 BSCE Curriculum &amp; Enrollment Tracker (private work)" />
+  <!-- Capstone in progress: no public link yet -->
+  <img align="top" src="assets/capstone-pos.svg" width="49%" alt="06 POS, Sales &amp; Inventory Forecasting System (capstone)" />
+</div>
+
+<div align="center">
+  <!-- No URL yet -->
+  <img align="top" src="assets/millielstudio.jpg" width="49%" alt="07 MillielStudio" />
+  <a href="https://k5iko945.github.io/eco-check/">
+    <img align="top" src="assets/ecocheck.png" width="49%" alt="08 Eco-Check" />
+  </a>
+</div>
+
+<br />
+
+<p align="center">
+  <b>01</b> · <a href="https://liel-resume-generator.vercel.app/">Résumé Blueprint</a> − Live<br />
+  <b>02</b> · <a href="https://liel-cert-blueprint.vercel.app/">Cert Blueprint</a> − Live<br />
+  <b>03</b> · <a href="https://draftlab-blush.vercel.app/">DraftLab</a> − Live<br />
+  <b>04</b> · <a href="https://lilo-for-kids.vercel.app/">Lilo for Kids</a> − Live<br />
+  <b>05</b> · BSCE Curriculum &amp; Enrollment Tracker − Private Work (Google Sheets)<br />
+  <b>06</b> · POS, Sales &amp; Inventory Forecasting System − Capstone, In Progress<br />
+  <b>07</b> · MillielStudio − Work in Progress<br />
+  <b>08</b> · <a href="https://k5iko945.github.io/eco-check/">Eco-Check</a> − Work in Progress
+</p>
 
 <br />
 <br />
