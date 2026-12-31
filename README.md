@@ -57,7 +57,7 @@
     <img align="top" src="assets/draftlab.jpg" width="49%" alt="03 DraftLab" />
   </a>
   <a href="https://lilo-for-kids.vercel.app/">
-    <img align="top" src="assets/lilo-for-kids.svg" width="49%" alt="04 Lilo for Kids" />
+    <img align="top" src="assets/lilo-for-kids.png" width="49%" alt="04 Lilo for Kids" />
   </a>
 </div>
 
