@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="84" viewBox="0 0 1000 84" role="img" aria-label="End of Drawing Set — Milliel Studio">
+  <defs>
+    <pattern id="f-minor" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="0.75"/>
+    </pattern>
+    <linearGradient id="f-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d3b82"/>
+      <stop offset="100%" stop-color="#071b3d"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+      .sans { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect width="1000" height="84" rx="6" fill="url(#f-bg)"/>
+  <rect width="1000" height="84" rx="6" fill="url(#f-minor)"/>
+  <rect x="8" y="8" width="984" height="68" rx="3" fill="none" stroke="#ffffff" stroke-opacity="0.38" stroke-width="1"/>
+  <path d="M8 22 L8 8 L22 8 M978 8 L992 8 L992 22 M8 62 L8 76 L22 76 M978 76 L992 76 L992 62" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+
+  <!-- Divider marks -->
+  <line x1="312" y1="22" x2="312" y2="62" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1"/>
+  <line x1="752" y1="22" x2="752" y2="62" stroke="#ffffff" stroke-opacity="0.24" stroke-width="1"/>
+
+  <text x="28" y="37" class="mono" fill="#7dd3fc" font-size="9.5" letter-spacing="1.6">END OF DRAWING SET</text>
+  <text x="28" y="55" class="mono" fill="#ffffff" font-size="12" font-weight="700" letter-spacing="1.4">MILLIEL STUDIO</text>
+
+  <text x="532" y="46" class="sans" text-anchor="middle" fill="#c5d9ff" font-size="13">Thanks for visiting — feel free to explore the blueprints.</text>
+
+  <text x="972" y="37" class="mono" text-anchor="end" fill="#7dd3fc" font-size="9.5" letter-spacing="1.5">REVISION</text>
+  <text x="972" y="55" class="mono" text-anchor="end" fill="#ffffff" font-size="12" font-weight="700" letter-spacing="1.4">REV 2.0 · @K5IKO945</text>
+</svg>
