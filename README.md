@@ -133,28 +133,40 @@
       <sub>Visual campus attendance with 3D Lilo &amp; Tati, orbital progress, optional signatures &amp; printable sheets.</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://certmap-seven.vercel.app/">
+        <img src="assets/certmap.jpg" width="100%" alt="09 CertMap" />
+      </a>
+      <br />
+      <code>SHEET 09</code> <b><a href="https://certmap-seven.vercel.app/">CertMap</a></b> &nbsp;<img align="absmiddle" src="https://img.shields.io/badge/LIVE-38BDF8?style=flat-square&labelColor=0A2B5E" alt="Live" />
+      <br />
+      <sub>Free IT cert map across 11 tech platforms with a draggable Trophy Wall &amp; 3D Scholar Lilo.</sub>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 <br />
 
 <details open>
-  <summary><b>📐 Drafting Table — Capstone, In Progress &amp; Private Work (Sheets 09–11)</b></summary>
+  <summary><b>📐 Drafting Table — Capstone, In Progress &amp; Private Work (Sheets 10–12)</b></summary>
   <br />
   <table>
     <tr>
       <td width="50%" valign="top">
         <!-- Private work: preview is blurred on purpose -->
-        <img src="assets/ustp-bsce-tracker-private.png" width="100%" alt="09 BSCE Curriculum &amp; Enrollment Tracker (private work)" />
+        <img src="assets/ustp-bsce-tracker-private.png" width="100%" alt="10 BSCE Curriculum &amp; Enrollment Tracker (private work)" />
         <br />
-        <code>SHEET 09</code> <b>BSCE Curriculum &amp; Enrollment Tracker</b> &nbsp;<img align="absmiddle" src="https://img.shields.io/badge/PRIVATE_%C2%B7_GOOGLE_SHEETS-93C5FD?style=flat-square&labelColor=0A2B5E" alt="Private Google Sheets" />
+        <code>SHEET 10</code> <b>BSCE Curriculum &amp; Enrollment Tracker</b> &nbsp;<img align="absmiddle" src="https://img.shields.io/badge/PRIVATE_%C2%B7_GOOGLE_SHEETS-93C5FD?style=flat-square&labelColor=0A2B5E" alt="Private Google Sheets" />
         <br />
         <sub>Private Google Sheets automation system <i>(preview intentionally blurred)</i>.</sub>
       </td>
       <td width="50%" valign="top">
         <!-- Capstone in progress: no public link yet -->
-        <img src="assets/capstone-pos.svg" width="100%" alt="10 POS, Sales &amp; Inventory Forecasting System (capstone)" />
+        <img src="assets/capstone-pos.svg" width="100%" alt="11 POS, Sales &amp; Inventory Forecasting System (capstone)" />
         <br />
-        <code>SHEET 10</code> <b>POS, Sales &amp; Inventory Forecasting System</b> &nbsp;<img align="absmiddle" src="https://img.shields.io/badge/CAPSTONE-38BDF8?style=flat-square&labelColor=0A2B5E" alt="Capstone" />
+        <code>SHEET 11</code> <b>POS, Sales &amp; Inventory Forecasting System</b> &nbsp;<img align="absmiddle" src="https://img.shields.io/badge/CAPSTONE-38BDF8?style=flat-square&labelColor=0A2B5E" alt="Capstone" />
         <br />
         <sub>MSME point-of-sale &amp; Linear Regression demand forecasting blueprint.</sub>
       </td>
@@ -162,9 +174,9 @@
     <tr>
       <td width="50%" valign="top">
         <!-- No URL yet -->
-        <img src="assets/millielstudio.jpg" width="100%" alt="11 MillielStudio" />
+        <img src="assets/millielstudio.jpg" width="100%" alt="12 MillielStudio" />
         <br />
-        <code>SHEET 11</code> <b>MillielStudio</b> &nbsp;<img align="absmiddle" src="https://img.shields.io/badge/WIP-93C5FD?style=flat-square&labelColor=0A2B5E" alt="Work in Progress" />
+        <code>SHEET 12</code> <b>MillielStudio</b> &nbsp;<img align="absmiddle" src="https://img.shields.io/badge/WIP-93C5FD?style=flat-square&labelColor=0A2B5E" alt="Work in Progress" />
         <br />
         <sub>Interactive 3D apparel &amp; sewing pattern design studio.</sub>
       </td>
